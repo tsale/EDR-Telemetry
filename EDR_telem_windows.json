@@ -1162,7 +1162,7 @@
   {
     "Telemetry Feature Category": null,
     "Sub-Category": "USB Device Unmount",
-    "AIShieldNet": "No",
+    "AIShieldNet": "Yes",
     "BitDefender": "No",
     "C-Prot": "Yes",
     "Carbon Black": "No",

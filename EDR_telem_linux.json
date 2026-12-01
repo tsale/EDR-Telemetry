@@ -62,7 +62,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"File Modification",
-    "AIShieldNet":"No",
+    "AIShieldNet":"Partially",
     "Auditd":"Yes",
     "BitDefender":"Yes",
     "Cortex XDR":"Yes",
@@ -542,7 +542,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"Agent Stop",
-    "AIShieldNet":"No",
+    "AIShieldNet":"Partially",
     "Auditd":"No",
     "BitDefender":"Yes",
     "Cortex XDR":"No",
