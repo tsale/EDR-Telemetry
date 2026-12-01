@@ -2,6 +2,7 @@
   {
     "Telemetry Feature Category":"Process Activity",
     "Sub-Category":"Process Creation",
+    "AIShieldNet":"Via EventLogs",
     "Auditd":"Yes",
     "BitDefender":"Yes",
     "Cortex XDR":"Yes",
@@ -21,6 +22,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"Process Termination",
+    "AIShieldNet":"Partially",
     "Auditd":"No",
     "BitDefender":"Yes",
     "Cortex XDR":"Yes",
@@ -40,6 +42,7 @@
   {
     "Telemetry Feature Category":"File Manipulation",
     "Sub-Category":"File Creation",
+    "AIShieldNet":"Partially",
     "Auditd":"Yes",
     "BitDefender":"Yes",
     "Cortex XDR":"Yes",
@@ -59,6 +62,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"File Modification",
+    "AIShieldNet":"Partially",
     "Auditd":"Yes",
     "BitDefender":"Yes",
     "Cortex XDR":"Yes",
@@ -78,6 +82,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"File Deletion",
+    "AIShieldNet":"Partially",
     "Auditd":"Yes",
     "BitDefender":"Yes",
     "Cortex XDR":"Yes",
@@ -97,6 +102,7 @@
   {
     "Telemetry Feature Category":"User Activity",
     "Sub-Category":"User Logon",
+    "AIShieldNet":"Via EventLogs",
     "Auditd":"No",
     "BitDefender":"Yes",
     "Cortex XDR":"Yes",
@@ -116,6 +122,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"User Logoff",
+    "AIShieldNet":"Via EventLogs",
     "Auditd":"No",
     "BitDefender":"Yes",
     "Cortex XDR":"No",
@@ -135,6 +142,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"Logon Failed",
+    "AIShieldNet":"Via EventLogs",
     "Auditd":"No",
     "BitDefender":"No",
     "Cortex XDR":"Yes",
@@ -154,6 +162,7 @@
   {
     "Telemetry Feature Category":"Script Activity",
     "Sub-Category":"Script Content",
+    "AIShieldNet":"Partially",
     "Auditd":"No",
     "BitDefender":"No",
     "Cortex XDR":"No",
@@ -173,6 +182,7 @@
   {
     "Telemetry Feature Category":"Network Activity",
     "Sub-Category":"Network Connection",
+    "AIShieldNet":"Via EventLogs",
     "Auditd":"Yes",
     "BitDefender":"Yes",
     "Cortex XDR":"Yes",
@@ -192,6 +202,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"Network Socket Listen",
+    "AIShieldNet":"Partially",
     "Auditd":"Yes",
     "BitDefender":"Yes",
     "Cortex XDR":"Yes",
@@ -211,6 +222,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"DNS Query",
+    "AIShieldNet":"Partially",
     "Auditd":"No",
     "BitDefender":"No",
     "Cortex XDR":"No",
@@ -230,6 +242,7 @@
   {
     "Telemetry Feature Category":"Scheduled Task Activity",
     "Sub-Category":"Scheduled Task",
+    "AIShieldNet":"Via EventLogs",
     "Auditd":"No",
     "BitDefender":"No",
     "Cortex XDR":"No",
@@ -249,6 +262,7 @@
   {
     "Telemetry Feature Category":"User Account Activity",
     "Sub-Category":"User Account Created",
+    "AIShieldNet":"Via EventLogs",
     "Auditd":"No",
     "BitDefender":"Yes",
     "Cortex XDR":"No",
@@ -268,6 +282,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"User Account Modified",
+    "AIShieldNet":"Via EventLogs",
     "Auditd":"No",
     "BitDefender":"No",
     "Cortex XDR":"No",
@@ -287,6 +302,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"User Account Deleted",
+    "AIShieldNet":"Via EventLogs",
     "Auditd":"No",
     "BitDefender":"No",
     "Cortex XDR":"No",
@@ -306,6 +322,7 @@
   {
     "Telemetry Feature Category":"Driver\/Module Activity",
     "Sub-Category":"Driver Load",
+    "AIShieldNet":"Via EventLogs",
     "Auditd":"Yes",
     "BitDefender":"No",
     "Cortex XDR":"No",
@@ -325,6 +342,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"Image Load",
+    "AIShieldNet":"No",
     "Auditd":"Yes",
     "BitDefender":"Yes",
     "Cortex XDR":"Yes",
@@ -344,6 +362,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"eBPF Event",
+    "AIShieldNet":"Via EventLogs",
     "Auditd":"Yes",
     "BitDefender":"No",
     "Cortex XDR":"No",
@@ -363,6 +382,7 @@
   {
     "Telemetry Feature Category":"Access Activity",
     "Sub-Category":"Raw Access Read",
+    "AIShieldNet":"No",
     "Auditd":"Yes",
     "BitDefender":"No",
     "Cortex XDR":"No",
@@ -382,6 +402,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"Process Access",
+    "AIShieldNet":"Via EventLogs",
     "Auditd":"Yes",
     "BitDefender":"Yes",
     "Cortex XDR":"No",
@@ -401,6 +422,7 @@
   {
     "Telemetry Feature Category":"Process Tampering Activity",
     "Sub-Category":"Process Tampering",
+    "AIShieldNet":"Via EventLogs",
     "Auditd":"Yes",
     "BitDefender":"Yes",
     "Cortex XDR":"No",
@@ -420,6 +442,7 @@
   {
     "Telemetry Feature Category":"Anonymous File Activity",
     "Sub-Category":"Memory-Backed File Creation",
+    "AIShieldNet":"Via EventLogs",
     "Auditd":"Pending Response",
     "BitDefender":"Pending Response",
     "Cortex XDR":"Pending Response",
@@ -439,6 +462,7 @@
   {
     "Telemetry Feature Category":"Service Activity",
     "Sub-Category":"Service Creation",
+    "AIShieldNet":"Via EventLogs",
     "Auditd":"No",
     "BitDefender":"No",
     "Cortex XDR":"No",
@@ -458,6 +482,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"Service Modification",
+    "AIShieldNet":"Partially",
     "Auditd":"No",
     "BitDefender":"No",
     "Cortex XDR":"No",
@@ -477,6 +502,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"Service Deletion",
+    "AIShieldNet":"Via EventLogs",
     "Auditd":"No",
     "BitDefender":"No",
     "Cortex XDR":"No",
@@ -496,6 +522,7 @@
   {
     "Telemetry Feature Category":"EDR SysOps",
     "Sub-Category":"Agent Start",
+    "AIShieldNet":"No",
     "Auditd":"No",
     "BitDefender":"Yes",
     "Cortex XDR":"Yes",
@@ -515,6 +542,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"Agent Stop",
+    "AIShieldNet":"Partially",
     "Auditd":"No",
     "BitDefender":"Yes",
     "Cortex XDR":"No",
@@ -534,6 +562,7 @@
   {
     "Telemetry Feature Category":"Hash Algorithms",
     "Sub-Category":"MD5",
+    "AIShieldNet":"Yes",
     "Auditd":"No",
     "BitDefender":"Yes",
     "Cortex XDR":"Yes",
@@ -553,6 +582,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"SHA",
+    "AIShieldNet":"Yes",
     "Auditd":"No",
     "BitDefender":"Yes",
     "Cortex XDR":"Yes",
@@ -572,6 +602,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"Fuzzy Hash",
+    "AIShieldNet":"Yes",
     "Auditd":"No",
     "BitDefender":"No",
     "Cortex XDR":"No",
@@ -591,6 +622,7 @@
   {
     "Telemetry Feature Category":"File Metadata",
     "Sub-Category":"File Entropy",
+    "AIShieldNet":"Yes",
     "Auditd":"Pending Response",
     "BitDefender":"Pending Response",
     "Cortex XDR":"Pending Response",
@@ -610,6 +642,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"File Header Bytes",
+    "AIShieldNet":"Yes",
     "Auditd":"Pending Response",
     "BitDefender":"Pending Response",
     "Cortex XDR":"Pending Response",
@@ -629,6 +662,7 @@
   {
     "Telemetry Feature Category":null,
     "Sub-Category":"File Size",
+    "AIShieldNet":"Yes",
     "Auditd":"Pending Response",
     "BitDefender":"Pending Response",
     "Cortex XDR":"Pending Response",
