@@ -14,6 +14,7 @@
     "LimaCharlie":"Yes",
     "MDE":"Yes",
     "Qualys":"Yes",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"Yes",
     "Uptycs":"Yes"
@@ -33,6 +34,7 @@
     "LimaCharlie":"Yes",
     "MDE":"No",
     "Qualys":"Yes",
+    "SAVA": "Yes",
     "SentinelOne":"No",
     "Sysmon":"Yes",
     "Uptycs":"Yes"
@@ -52,6 +54,7 @@
     "LimaCharlie":"Yes",
     "MDE":"Yes",
     "Qualys":"Yes",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"Yes",
     "Uptycs":"Yes"
@@ -71,6 +74,7 @@
     "LimaCharlie":"Yes",
     "MDE":"Partially",
     "Qualys":"Yes",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"No",
     "Uptycs":"Yes"
@@ -90,6 +94,7 @@
     "LimaCharlie":"Yes",
     "MDE":"Yes",
     "Qualys":"Yes",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"Yes",
     "Uptycs":"Yes"
@@ -109,6 +114,7 @@
     "LimaCharlie":"No",
     "MDE":"Yes",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"No",
     "Uptycs":"Yes"
@@ -128,6 +134,7 @@
     "LimaCharlie":"No",
     "MDE":"No",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"No",
     "Sysmon":"No",
     "Uptycs":"Yes"
@@ -147,6 +154,7 @@
     "LimaCharlie":"No",
     "MDE":"Yes",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"No",
     "Uptycs":"Yes"
@@ -166,6 +174,7 @@
     "LimaCharlie":"No",
     "MDE":"Yes",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"No",
     "Sysmon":"No",
     "Uptycs":"Via EnablingTelemetry"
@@ -185,6 +194,7 @@
     "LimaCharlie":"Yes",
     "MDE":"Yes",
     "Qualys":"Yes",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"Yes",
     "Uptycs":"Yes"
@@ -204,6 +214,7 @@
     "LimaCharlie":"Partially",
     "MDE":"Yes",
     "Qualys":"Partially",
+    "SAVA": "Yes",
     "SentinelOne":"No",
     "Sysmon":"No",
     "Uptycs":"Yes"
@@ -223,6 +234,7 @@
     "LimaCharlie":"Yes",
     "MDE":"No",
     "Qualys":"Via EnablingTelemetry",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"No",
     "Uptycs":"Yes"
@@ -242,6 +254,7 @@
     "LimaCharlie":"No",
     "MDE":"No",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"No",
     "Uptycs":"Yes"
@@ -261,6 +274,7 @@
     "LimaCharlie":"No",
     "MDE":"No",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"No",
     "Uptycs":"Yes"
@@ -280,6 +294,7 @@
     "LimaCharlie":"No",
     "MDE":"No",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"No",
     "Sysmon":"No",
     "Uptycs":"Yes"
@@ -299,6 +314,7 @@
     "LimaCharlie":"No",
     "MDE":"No",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"No",
     "Uptycs":"Yes"
@@ -318,6 +334,7 @@
     "LimaCharlie":"No",
     "MDE":"Via EnablingTelemetry",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"No",
     "Sysmon":"No",
     "Uptycs":"Yes"
@@ -337,6 +354,7 @@
     "LimaCharlie":"No",
     "MDE":"No",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"No",
     "Sysmon":"No",
     "Uptycs":"Yes"
@@ -356,6 +374,7 @@
     "LimaCharlie":"No",
     "MDE":"Via EnablingTelemetry",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"No",
     "Uptycs":"Via EnablingTelemetry"
@@ -375,6 +394,7 @@
     "LimaCharlie":"No",
     "MDE":"No",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"No",
     "Sysmon":"Yes",
     "Uptycs":"Via EnablingTelemetry"
@@ -394,6 +414,7 @@
     "LimaCharlie":"No",
     "MDE":"No",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"No",
     "Sysmon":"No",
     "Uptycs":"Via EnablingTelemetry"
@@ -413,6 +434,7 @@
     "LimaCharlie":"No",
     "MDE":"No",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"No",
     "Uptycs":"Via EnablingTelemetry"
@@ -432,6 +454,7 @@
     "LimaCharlie":"Pending Response",
     "MDE":"Pending Response",
     "Qualys":"Pending Response",
+    "SAVA": "Yes",
     "SentinelOne":"Pending Response",
     "Sysmon":"Pending Response",
     "Uptycs":"Pending Response"
@@ -451,6 +474,7 @@
     "LimaCharlie":"Yes",
     "MDE":"Partially",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"No",
     "Uptycs":"No"
@@ -470,6 +494,7 @@
     "LimaCharlie":"Yes",
     "MDE":"No",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"Yes",
     "Uptycs":"No"
@@ -489,6 +514,7 @@
     "LimaCharlie":"No",
     "MDE":"No",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"No",
     "Sysmon":"No",
     "Uptycs":"No"
@@ -508,6 +534,7 @@
     "LimaCharlie":"Yes",
     "MDE":"Yes",
     "Qualys":"Yes",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"No",
     "Uptycs":"Yes"
@@ -527,6 +554,7 @@
     "LimaCharlie":"Yes",
     "MDE":"Yes",
     "Qualys":"Yes",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"No",
     "Uptycs":"Yes"
@@ -546,6 +574,7 @@
     "LimaCharlie":"Yes",
     "MDE":"Yes",
     "Qualys":"Yes",
+    "SAVA": "Yes",
     "SentinelOne":"No",
     "Sysmon":"Yes",
     "Uptycs":"Yes"
@@ -565,6 +594,7 @@
     "LimaCharlie":"Yes",
     "MDE":"Yes",
     "Qualys":"Yes",
+    "SAVA": "Yes",
     "SentinelOne":"Yes",
     "Sysmon":"Yes",
     "Uptycs":"Yes"
@@ -584,6 +614,7 @@
     "LimaCharlie":"Yes",
     "MDE":"No",
     "Qualys":"No",
+    "SAVA": "Yes",
     "SentinelOne":"No",
     "Sysmon":"Yes",
     "Uptycs":"Yes"
@@ -603,6 +634,7 @@
     "LimaCharlie":"Pending Response",
     "MDE":"Pending Response",
     "Qualys":"Pending Response",
+    "SAVA": "Yes",
     "SentinelOne":"Pending Response",
     "Sysmon":"Pending Response",
     "Uptycs":"Pending Response"
@@ -622,6 +654,7 @@
     "LimaCharlie":"Pending Response",
     "MDE":"Pending Response",
     "Qualys":"Pending Response",
+    "SAVA": "Yes",
     "SentinelOne":"Pending Response",
     "Sysmon":"Pending Response",
     "Uptycs":"Yes"
@@ -641,6 +674,7 @@
     "LimaCharlie":"Pending Response",
     "MDE":"Pending Response",
     "Qualys":"Pending Response",
+    "SAVA": "Yes",
     "SentinelOne":"Pending Response",
     "Sysmon":"Pending Response",
     "Uptycs":"Yes"
