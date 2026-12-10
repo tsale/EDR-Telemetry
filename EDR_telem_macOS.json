@@ -28,7 +28,7 @@
     "Phorion": "Yes",
     "Qualys": "Yes",
     "Uptycs": "Pending Response",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -212,7 +212,7 @@
     "Qualys": "No",
     "Uptycs": "Pending Response",
     "SentinelOne": "No",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": "Script Activity",
@@ -228,7 +228,7 @@
     "Qualys": "No",
     "Uptycs": "No",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": "Network Activity",
@@ -258,7 +258,7 @@
     "Phorion": "No",
     "Qualys": "No",
     "Uptycs": "Via EnablingTelemetry",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -274,7 +274,7 @@
     "Qualys": "No",
     "Uptycs": "Yes",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": "Scheduled Task & Persistence Activity",
@@ -290,7 +290,7 @@
     "Qualys": "No",
     "Uptycs": "No",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -306,7 +306,7 @@
     "Qualys": "No",
     "Uptycs": "No",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -321,7 +321,7 @@
     "Phorion": "Yes",
     "Qualys": "No",
     "Uptycs": "No",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -337,7 +337,7 @@
     "Qualys": "No",
     "Uptycs": "No",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -353,7 +353,7 @@
     "Qualys": "No",
     "Uptycs": "No",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -369,7 +369,7 @@
     "Qualys": "No",
     "Uptycs": "No",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": "User Account Activity",
@@ -385,7 +385,7 @@
     "Qualys": "No",
     "Uptycs": "No",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -401,7 +401,7 @@
     "Qualys": "No",
     "Uptycs": "No",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -417,7 +417,7 @@
     "Qualys": "No",
     "Uptycs": "No",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -433,7 +433,7 @@
     "Qualys": "No",
     "Uptycs": "No",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": "System Extension & Driver Activity",
@@ -539,7 +539,7 @@
     "Phorion": "No",
     "Qualys": "No",
     "Uptycs": "Pending Response",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -554,7 +554,7 @@
     "Phorion": "Yes",
     "Qualys": "No",
     "Uptycs": "Pending Response",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -585,7 +585,7 @@
     "Qualys": "No",
     "Uptycs": "Pending Response",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -630,7 +630,7 @@
     "Phorion": "No",
     "Qualys": "No",
     "Uptycs": "No",
-    "Cortex XDR": "Partially"
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -646,7 +646,7 @@
     "Qualys": "No",
     "Uptycs": "No",
     "SentinelOne": "No",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -662,7 +662,7 @@
     "Qualys": "No",
     "Uptycs": "No",
     "SentinelOne": "No",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -678,7 +678,7 @@
     "Qualys": "No",
     "Uptycs": "No",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -693,7 +693,7 @@
     "Phorion": "Yes",
     "Qualys": "No",
     "Uptycs": "No",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": "Access Activity",
@@ -708,7 +708,7 @@
     "Phorion": "No",
     "Qualys": "No",
     "Uptycs": "No",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -723,7 +723,7 @@
     "Phorion": "Yes",
     "Qualys": "No",
     "Uptycs": "No",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": "Process Tampering Activity",
@@ -738,7 +738,7 @@
     "Phorion": "Yes",
     "Qualys": "No",
     "Uptycs": "No",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": "Device Activity",
@@ -754,7 +754,7 @@
     "Qualys": "No",
     "Uptycs": "Yes",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -770,7 +770,7 @@
     "Qualys": "No",
     "Uptycs": "Yes",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": "EDR SysOps",
@@ -879,7 +879,7 @@
     "Qualys": "No",
     "Uptycs": "No",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -894,7 +894,7 @@
     "Phorion": "Yes",
     "Qualys": "No",
     "Uptycs": "No",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   },
   {
     "Telemetry Feature Category": null,
@@ -910,6 +910,6 @@
     "Qualys": "No",
     "Uptycs": "No",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "No"
   }
 ]

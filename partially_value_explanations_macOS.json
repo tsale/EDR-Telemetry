@@ -460,10 +460,7 @@
     "BitDefender": "",
     "Qualys": "",
     "CrowdStrike": "",
-    "MDE": "",
-    "Cortex XDR": {
-      "Partially": "Cortex records a tccd AUTHREQ_PROMPTING entry as an Event Log, which looks like collected macOS system log text and not a dedicated TCC sensor event. Only the prompt was seen; no allow or deny decision, policy change or access check was recorded."
-    }
+    "MDE": ""
   },
   {
     "Telemetry Feature Category": null,
