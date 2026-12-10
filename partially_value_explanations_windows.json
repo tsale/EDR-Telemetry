@@ -1146,7 +1146,7 @@
     "Sub-Category":"Pipe Creation",
     "BitDefender":"",
     "Carbon Black":{"Partially":"Reports only named pipes for file creation events."},
-    "Cortex XDR":"",
+    "Cortex XDR":{"Partially":"Pipe creation appears as a File Create on \\Device\\NamedPipe\\<name> in some runs (2 of 3 tests) and not in others. Pipe connections produced no event."},
     "CrowdStrike":"",
     "Cybereason":"",
     "Cylance":" ",
