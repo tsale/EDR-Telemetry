@@ -234,6 +234,18 @@
     ]
   },
   {
+    "changed_telemetry_cells": 0,
+    "contributor_class": "unknown",
+    "contributor_login": "Prosfinity",
+    "direct_commits": 0,
+    "evidence_types_used": [],
+    "merged_prs": 0,
+    "negative_score_delta": 0.0,
+    "positive_score_delta": 0.0,
+    "prs_opened": 1,
+    "vendors_affected": []
+  },
+  {
     "changed_telemetry_cells": 81,
     "contributor_class": "unknown",
     "contributor_login": "Robert-HarfangLab",
@@ -327,6 +339,18 @@
     ]
   },
   {
+    "changed_telemetry_cells": 0,
+    "contributor_class": "unknown",
+    "contributor_login": "aahmetdurmaz",
+    "direct_commits": 0,
+    "evidence_types_used": [],
+    "merged_prs": 0,
+    "negative_score_delta": 0.0,
+    "positive_score_delta": 0.0,
+    "prs_opened": 3,
+    "vendors_affected": []
+  },
+  {
     "changed_telemetry_cells": 3,
     "contributor_class": "unknown",
     "contributor_login": "alextrender",
@@ -408,10 +432,10 @@
     "contributor_login": "github-actions[bot]",
     "direct_commits": 0,
     "evidence_types_used": [],
-    "merged_prs": 0,
+    "merged_prs": 1,
     "negative_score_delta": 0.0,
     "positive_score_delta": 0.0,
-    "prs_opened": 1,
+    "prs_opened": 2,
     "vendors_affected": []
   },
   {
@@ -636,16 +660,22 @@
     ]
   },
   {
-    "changed_telemetry_cells": 0,
+    "changed_telemetry_cells": 63,
     "contributor_class": "unknown",
     "contributor_login": "malwr4n6",
     "direct_commits": 0,
-    "evidence_types_used": [],
-    "merged_prs": 0,
-    "negative_score_delta": 0.0,
-    "positive_score_delta": 0.0,
+    "evidence_types_used": [
+      "private_documentation",
+      "sanitized_logs",
+      "telemetry_generator"
+    ],
+    "merged_prs": 2,
+    "negative_score_delta": -0.4,
+    "positive_score_delta": 0.9,
     "prs_opened": 3,
-    "vendors_affected": []
+    "vendors_affected": [
+      "cortex_xdr"
+    ]
   },
   {
     "changed_telemetry_cells": 20,
@@ -821,10 +851,10 @@
       "telemetry_generator",
       "unknown"
     ],
-    "merged_prs": 38,
+    "merged_prs": 39,
     "negative_score_delta": -1.0,
     "positive_score_delta": 21.05,
-    "prs_opened": 40,
+    "prs_opened": 41,
     "vendors_affected": [
       "auditd",
       "bitdefender",
