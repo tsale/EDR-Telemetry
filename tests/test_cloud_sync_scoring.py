@@ -79,3 +79,29 @@ def test_other_platforms_do_not_apply_windows_override(sync, platform):
     getattr(sync, f'update_{platform}_data')(db, 'example/repo', 'commit')
     assert all('optional' not in call.args[0] for call in telemetry.insert.call_args_list)
     telemetry.update.assert_not_called()
+
+
+@pytest.mark.parametrize('blank_category', [None, ''])
+def test_partial_explanations_inherit_categories_independently(sync, monkeypatch, blank_category):
+    rows = [
+        {'Telemetry Feature Category': 'Files', 'Sub-Category': 'Access', 'EDR': 'Partially'},
+        {'Telemetry Feature Category': 'Processes', 'Sub-Category': 'Access', 'EDR': 'Partially'},
+        {'Telemetry Feature Category': None, 'Sub-Category': 'Creation', 'EDR': 'Yes'},
+    ]
+    explanations = [
+        {'Telemetry Feature Category': 'Processes', 'Sub-Category': 'Creation',
+         'EDR': {'Partially': 'Old note'}},
+        {'Telemetry Feature Category': blank_category, 'Sub-Category': 'Access',
+         'EDR': {'Partially': 'Process note'}},
+        {'Telemetry Feature Category': 'Files', 'Sub-Category': 'Access',
+         'EDR': {'Partially': 'File note'}},
+    ]
+    monkeypatch.setattr(sync, 'fetch_json_data', lambda url: explanations if 'explanations' in url else rows)
+    db, _, results = mock_tables([])
+
+    stats = sync.update_macos_data(db, 'example/repo', 'commit')
+
+    assert stats['errors'] == 0
+    assert [call.args[0]['explanation'] for call in results.upsert.call_args_list] == [
+        'File note', 'Process note', None,
+    ]
