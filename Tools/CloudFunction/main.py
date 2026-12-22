@@ -105,6 +105,18 @@ def fetch_json_data(url: str) -> List[Dict]:
         raise
 
 
+def _index_explanations(rows: List[Dict]) -> Dict[Tuple[str, str], Dict]:
+    """Carry categories forward in the explanation file's own row order."""
+    explanations = {}
+    category = ''
+    for row in rows:
+        category = row.get('Telemetry Feature Category') or category
+        subcategory = row.get('Sub-Category')
+        if category and subcategory:
+            explanations.setdefault((category, subcategory), row)
+    return explanations
+
+
 def _update_platform_data(
     supabase: Client,
     telemetry_url: str,
@@ -118,7 +130,7 @@ def _update_platform_data(
     logger.info(f"Starting {platform_label} data update")
 
     telemetry_data = fetch_json_data(telemetry_url)
-    explanations_data = fetch_json_data(explanations_url) if explanations_url else []
+    explanations = _index_explanations(fetch_json_data(explanations_url)) if explanations_url else {}
 
     stats = {
         'categories_added': 0,
@@ -186,17 +198,10 @@ def _update_platform_data(
                         continue
 
                     explanation = None
-                    if status == 'Partially' and explanations_data:
-                        explanation_entry = next(
-                            (exp for exp in explanations_data
-                             if exp.get('Telemetry Feature Category') == category
-                             and exp.get('Sub-Category') == subcategory),
-                            None,
-                        )
-                        if (explanation_entry and edr_name in explanation_entry
-                                and isinstance(explanation_entry[edr_name], dict)
-                                and 'Partially' in explanation_entry[edr_name]):
-                            explanation = explanation_entry[edr_name]['Partially']
+                    if status == 'Partially':
+                        vendor_notes = explanations.get(category_key, {}).get(edr_name)
+                        if isinstance(vendor_notes, dict):
+                            explanation = vendor_notes.get('Partially')
 
                     score_result = supabase.table(results_table).upsert({
                         'telemetry_id': telemetry_id,
