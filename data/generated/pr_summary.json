@@ -4245,41 +4245,73 @@
   },
   {
     "author": "malwr4n6",
-    "categories_affected": [],
+    "categories_affected": [
+      "Access Activity",
+      "Code Signing & Trust Activity",
+      "Device Activity",
+      "EDR SysOps",
+      "File Activity",
+      "File Metadata",
+      "Network Activity",
+      "Privacy & TCC Activity",
+      "Process Activity",
+      "Process Tampering Activity",
+      "Scheduled Task & Persistence Activity",
+      "Script Activity",
+      "Service Activity",
+      "System Extension & Driver Activity",
+      "User & Session Activity",
+      "User Account Activity"
+    ],
     "changed_score_bearing_files": [
       "EDR_telem_macOS.json"
     ],
-    "changed_telemetry_cells": 0,
+    "changed_telemetry_cells": 59,
     "created_at": "2026-07-08T12:49:29Z",
     "draft": false,
-    "evidence_types": [],
+    "evidence_types": [
+      "private_documentation",
+      "sanitized_logs"
+    ],
     "maintainer_reviewed": false,
-    "merged_at": null,
+    "merged_at": "2026-12-22T18:45:33Z",
     "pr_number": 211,
     "public_url": "https://github.com/tsale/EDR-Telemetry/pull/211",
     "score_delta": 0.0,
-    "state": "open",
-    "title": "Add Cortex XDR macOS telemetry mappings \u2014 47 sub-categories",
-    "vendors_affected": []
+    "state": "merged",
+    "title": "Add Cortex XDR macOS telemetry mappings: 9 Yes, 2 Partially, 31 No",
+    "vendors_affected": [
+      "cortex_xdr"
+    ]
   },
   {
     "author": "malwr4n6",
-    "categories_affected": [],
+    "categories_affected": [
+      "Device Operations",
+      "Named Pipe Activity",
+      "Other Relevant Events"
+    ],
     "changed_score_bearing_files": [
       "EDR_telem_windows.json"
     ],
-    "changed_telemetry_cells": 0,
+    "changed_telemetry_cells": 4,
     "created_at": "2026-07-09T12:49:46Z",
     "draft": false,
-    "evidence_types": [],
+    "evidence_types": [
+      "private_documentation",
+      "sanitized_logs",
+      "telemetry_generator"
+    ],
     "maintainer_reviewed": false,
-    "merged_at": null,
+    "merged_at": "2026-12-22T18:22:29Z",
     "pr_number": 212,
     "public_url": "https://github.com/tsale/EDR-Telemetry/pull/212",
-    "score_delta": 0.0,
-    "state": "open",
-    "title": "Update Cortex XDR Windows telemetry mappings \u2014 13 sub-categories upgraded",
-    "vendors_affected": []
+    "score_delta": 0.5,
+    "state": "merged",
+    "title": "Update Cortex XDR Windows telemetry mappings",
+    "vendors_affected": [
+      "cortex_xdr"
+    ]
   },
   {
     "author": "joshlemon",
@@ -4367,11 +4399,11 @@
     "draft": false,
     "evidence_types": [],
     "maintainer_reviewed": false,
-    "merged_at": null,
+    "merged_at": "2026-11-28T05:18:40Z",
     "pr_number": 217,
     "public_url": "https://github.com/tsale/EDR-Telemetry/pull/217",
     "score_delta": 0.0,
-    "state": "open",
+    "state": "merged",
     "title": "Generate telemetry statistics",
     "vendors_affected": []
   },
@@ -4546,7 +4578,7 @@
     "pr_number": 224,
     "public_url": "https://github.com/tsale/EDR-Telemetry/pull/224",
     "score_delta": 0.0,
-    "state": "open",
+    "state": "closed",
     "title": "Add Oysa Linux telemetry column",
     "vendors_affected": []
   },
@@ -4622,6 +4654,117 @@
     "score_delta": 0.0,
     "state": "merged",
     "title": "Remove accidentally committed __pycache__ files",
+    "vendors_affected": []
+  },
+  {
+    "author": "Prosfinity",
+    "categories_affected": [],
+    "changed_score_bearing_files": [
+      "EDR_telem_linux.json",
+      "EDR_telem_windows.json"
+    ],
+    "changed_telemetry_cells": 0,
+    "created_at": "2026-11-30T15:49:12Z",
+    "draft": false,
+    "evidence_types": [],
+    "maintainer_reviewed": false,
+    "merged_at": null,
+    "pr_number": 231,
+    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/231",
+    "score_delta": 0.0,
+    "state": "open",
+    "title": "Add AIShieldNet (Prosfinity) \u2014 Windows and Linux",
+    "vendors_affected": []
+  },
+  {
+    "author": "aahmetdurmaz",
+    "categories_affected": [],
+    "changed_score_bearing_files": [
+      "EDR_telem_windows.json"
+    ],
+    "changed_telemetry_cells": 0,
+    "created_at": "2026-12-06T20:48:54Z",
+    "draft": false,
+    "evidence_types": [],
+    "maintainer_reviewed": false,
+    "merged_at": null,
+    "pr_number": 232,
+    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/232",
+    "score_delta": 0.0,
+    "state": "open",
+    "title": "Add SAVA Windows telemetry results",
+    "vendors_affected": []
+  },
+  {
+    "author": "aahmetdurmaz",
+    "categories_affected": [],
+    "changed_score_bearing_files": [
+      "EDR_telem_linux.json"
+    ],
+    "changed_telemetry_cells": 0,
+    "created_at": "2026-12-06T20:49:21Z",
+    "draft": false,
+    "evidence_types": [],
+    "maintainer_reviewed": false,
+    "merged_at": null,
+    "pr_number": 233,
+    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/233",
+    "score_delta": 0.0,
+    "state": "open",
+    "title": "Add SAVA Linux telemetry results",
+    "vendors_affected": []
+  },
+  {
+    "author": "aahmetdurmaz",
+    "categories_affected": [],
+    "changed_score_bearing_files": [
+      "EDR_telem_macOS.json"
+    ],
+    "changed_telemetry_cells": 0,
+    "created_at": "2026-12-06T20:50:49Z",
+    "draft": false,
+    "evidence_types": [],
+    "maintainer_reviewed": false,
+    "merged_at": null,
+    "pr_number": 234,
+    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/234",
+    "score_delta": 0.0,
+    "state": "open",
+    "title": "Add SAVA macOS telemetry results",
+    "vendors_affected": []
+  },
+  {
+    "author": "github-actions[bot]",
+    "categories_affected": [],
+    "changed_score_bearing_files": [],
+    "changed_telemetry_cells": 0,
+    "created_at": "2026-12-22T18:27:50Z",
+    "draft": false,
+    "evidence_types": [],
+    "maintainer_reviewed": false,
+    "merged_at": null,
+    "pr_number": 235,
+    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/235",
+    "score_delta": 0.0,
+    "state": "open",
+    "title": "Generate telemetry statistics",
+    "vendors_affected": []
+  },
+  {
+    "author": "tsale",
+    "categories_affected": [],
+    "changed_score_bearing_files": [],
+    "changed_telemetry_cells": 0,
+    "created_at": "2026-12-22T19:08:25Z",
+    "draft": false,
+    "evidence_types": [],
+    "maintainer_reviewed": false,
+    "merged_at": "2026-12-22T19:11:59Z",
+    "pr_number": 236,
+    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/236",
+    "score_delta": 0.0,
+    "state": "merged",
+    "title": "Keep Partially explanations when the category is blank",
     "vendors_affected": []
   }
 ]

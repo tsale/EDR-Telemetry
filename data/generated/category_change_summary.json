@@ -70,6 +70,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -194,6 +195,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -218,6 +220,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -242,6 +245,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -265,6 +269,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -288,6 +293,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -311,6 +317,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -334,6 +341,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -357,6 +365,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -381,6 +390,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -477,7 +487,7 @@
     ],
     "sub_category": "Virtual Disk Mount",
     "telemetry_feature_category": "Device Operations",
-    "total_weighted_score_delta": 1.5,
+    "total_weighted_score_delta": 1.25,
     "vendors_affected": [
       "bitdefender",
       "c_prot",
@@ -831,6 +841,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -1001,6 +1012,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -1024,6 +1036,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -1048,6 +1061,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -1072,6 +1086,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -1096,6 +1111,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -1399,6 +1415,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -1422,6 +1439,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -1446,6 +1464,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -1645,14 +1664,14 @@
   },
   {
     "first_improvement_date": "2023-06-16",
-    "latest_improvement_date": "2025-05-03",
-    "number_of_improvements": 3,
+    "latest_improvement_date": "2026-12-22",
+    "number_of_improvements": 4,
     "platforms_affected": [
       "windows"
     ],
     "sub_category": "Pipe Connection",
     "telemetry_feature_category": "Named Pipe Activity",
-    "total_weighted_score_delta": 1.0,
+    "total_weighted_score_delta": 1.5,
     "vendors_affected": [
       "bitdefender",
       "c_prot",
@@ -1683,14 +1702,14 @@
   },
   {
     "first_improvement_date": "2023-06-16",
-    "latest_improvement_date": "2025-11-10",
-    "number_of_improvements": 4,
+    "latest_improvement_date": "2026-12-22",
+    "number_of_improvements": 5,
     "platforms_affected": [
       "windows"
     ],
     "sub_category": "Pipe Creation",
     "telemetry_feature_category": "Named Pipe Activity",
-    "total_weighted_score_delta": 0.8,
+    "total_weighted_score_delta": 1.2,
     "vendors_affected": [
       "bitdefender",
       "c_prot",
@@ -1982,7 +2001,7 @@
     ],
     "sub_category": "Group Policy Modification",
     "telemetry_feature_category": "Other Relevant Events",
-    "total_weighted_score_delta": 0.45,
+    "total_weighted_score_delta": 0.3,
     "vendors_affected": [
       "bitdefender",
       "c_prot",
@@ -2100,6 +2119,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -2123,6 +2143,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -2147,6 +2168,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -2171,6 +2193,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -2195,6 +2218,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -2255,6 +2279,7 @@
     "total_weighted_score_delta": 0.0,
     "vendors_affected": [
       "bitdefender",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -2551,6 +2576,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -2830,6 +2856,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -2854,6 +2881,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -2878,6 +2906,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -2901,6 +2930,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -2925,6 +2955,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -2949,6 +2980,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -3031,6 +3063,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -3095,6 +3128,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -3199,6 +3233,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -3222,6 +3257,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -3245,6 +3281,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -3268,6 +3305,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -3291,6 +3329,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -3314,6 +3353,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -3337,6 +3377,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -3360,6 +3401,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -3384,6 +3426,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -3407,6 +3450,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -3430,6 +3474,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -3454,6 +3499,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",
@@ -3554,6 +3600,7 @@
     "vendors_affected": [
       "bitdefender",
       "c_prot",
+      "cortex_xdr",
       "crowdstrike",
       "elastic",
       "eset_inspect",

@@ -4430,6 +4430,485 @@
     "vendor_display_name": "Cortex XDR"
   },
   {
+    "platform": "macos",
+    "points": [
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 1.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 2.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 2.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 2.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 3.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 3.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 3.0,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 3.7,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 3.7,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 4.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 4.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 4.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 4.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 4.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 4.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 4.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 4.7,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 4.7,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 5.7,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 5.7,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 6.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 7.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 8.2,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      },
+      {
+        "change_kind": "new_vendor_baseline",
+        "date": "2026-12-22",
+        "score": 8.45,
+        "score_delta": 0.0,
+        "source_commit": "1d2152c14d25ae212d9d432b8ec335b4f8be5b50",
+        "source_pr": 211
+      }
+    ],
+    "vendor_canonical_id": "cortex_xdr",
+    "vendor_display_name": "Cortex XDR"
+  },
+  {
     "platform": "windows",
     "points": [
       {
@@ -5895,6 +6374,38 @@
         "score_delta": 0.0,
         "source_commit": "495ba50dd4dcfea266db7ecc6b051540aaa1080e",
         "source_pr": 164
+      },
+      {
+        "change_kind": "coverage_downgrade",
+        "date": "2026-12-22",
+        "score": 68.2,
+        "score_delta": -0.25,
+        "source_commit": "4827f3bff8d16334494a80187f2c5dbc4b8ca58c",
+        "source_pr": 212
+      },
+      {
+        "change_kind": "coverage_upgrade",
+        "date": "2026-12-22",
+        "score": 68.6,
+        "score_delta": 0.4,
+        "source_commit": "4827f3bff8d16334494a80187f2c5dbc4b8ca58c",
+        "source_pr": 212
+      },
+      {
+        "change_kind": "coverage_upgrade",
+        "date": "2026-12-22",
+        "score": 69.1,
+        "score_delta": 0.5,
+        "source_commit": "4827f3bff8d16334494a80187f2c5dbc4b8ca58c",
+        "source_pr": 212
+      },
+      {
+        "change_kind": "coverage_downgrade",
+        "date": "2026-12-22",
+        "score": 68.95,
+        "score_delta": -0.15,
+        "source_commit": "4827f3bff8d16334494a80187f2c5dbc4b8ca58c",
+        "source_pr": 212
       }
     ],
     "vendor_canonical_id": "cortex_xdr",
