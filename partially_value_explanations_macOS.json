@@ -70,6 +70,9 @@
     "CrowdStrike": "",
     "MDE": {
       "Partially": "MDE's kauth framework hooks (vnode) capture file attribute operations (read_attr, write_attr, read_ex_attr, write_ex_attr, read_sec, write_sec) at the sensor level, but no dedicated FileAttributeChanged ActionType is surfaced in the DeviceFileEvents Advanced Hunting table."
+    },
+    "Cortex XDR": {
+      "Partially": "Only chflags produces an attribute event (Change Flags). chmod, chown, xattr and touch -t appear only as process records."
     }
   },
   {
@@ -86,6 +89,9 @@
     },
     "MDE": {
       "Partially": "MDE's kauth framework hooks capture file open and read operations at the sensor level for behavioral analysis, but no dedicated file access/open ActionType exists in the standard DeviceFileEvents Advanced Hunting table. Custom Data Collection (preview) can provide file access events via DeviceCustomFileEvents but requires a Microsoft Sentinel workspace."
+    },
+    "Cortex XDR": {
+      "Partially": "Cortex logs some reads (a system plist read shows as File Read) but not every read."
     }
   },
   {
