@@ -135,7 +135,7 @@
     "Qualys": "No",
     "Uptycs": "Yes",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": null,
@@ -151,7 +151,7 @@
     "Qualys": "No",
     "Uptycs": "Yes",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": null,
@@ -166,7 +166,7 @@
     "Phorion": "Yes",
     "Qualys": "No",
     "Uptycs": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": null,
@@ -181,7 +181,7 @@
     "Phorion": "Yes",
     "Qualys": "No",
     "Uptycs": "No",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": null,
@@ -196,7 +196,7 @@
     "Phorion": "Yes",
     "Qualys": "No",
     "Uptycs": "No",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": null,
@@ -448,7 +448,7 @@
     "Phorion": "Yes",
     "Qualys": "No",
     "Uptycs": "Pending Response",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": null,
@@ -463,7 +463,7 @@
     "Phorion": "Yes",
     "Qualys": "No",
     "Uptycs": "Pending Response",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": null,
@@ -478,7 +478,7 @@
     "Phorion": "No",
     "Qualys": "No",
     "Uptycs": "Pending Response",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": null,
@@ -493,7 +493,7 @@
     "Phorion": "No",
     "Qualys": "No",
     "Uptycs": "Pending Response",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": null,
@@ -508,7 +508,7 @@
     "Phorion": "Yes",
     "Qualys": "No",
     "Uptycs": "Pending Response",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": "Code Signing & Trust Activity",
@@ -569,7 +569,7 @@
     "Phorion": "Yes",
     "Qualys": "No",
     "Uptycs": "Pending Response",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": null,
@@ -600,7 +600,7 @@
     "Phorion": "Yes",
     "Qualys": "No",
     "Uptycs": "No",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": null,
@@ -615,7 +615,7 @@
     "Phorion": "Yes",
     "Qualys": "No",
     "Uptycs": "Pending Response",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": "Privacy & TCC Activity",
@@ -785,7 +785,7 @@
     "Phorion": "No",
     "Qualys": "Yes",
     "Uptycs": "No",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": null,
@@ -800,7 +800,7 @@
     "Phorion": "No",
     "Qualys": "Yes",
     "Uptycs": "No",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": null,
@@ -816,7 +816,7 @@
     "Qualys": "No",
     "Uptycs": "No",
     "SentinelOne": "Yes",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": "File Metadata",
@@ -863,7 +863,7 @@
     "Phorion": "Yes",
     "Qualys": "No",
     "Uptycs": "No",
-    "Cortex XDR": null
+    "Cortex XDR": "Pending Response"
   },
   {
     "Telemetry Feature Category": "Service Activity",
